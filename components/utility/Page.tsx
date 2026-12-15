@@ -50,6 +50,8 @@ function Page({
 
           {/* Open Graph */}
           <meta property="og:type" content="website" />
+          <meta property="og:site_name" content="Muhammad Tanveer Abbas" />
+          <meta property="og:locale" content="en_US" />
           <meta
             property="og:url"
             content="https://tanveer-v2-portfolio.netlify.app/"
@@ -59,6 +61,17 @@ function Page({
           <meta
             property="og:image"
             content="https://tanveer-v2-portfolio.netlify.app/static/misc/og.png"
+          />
+          <meta
+            property="og:image:secure_url"
+            content="https://tanveer-v2-portfolio.netlify.app/static/misc/og.png"
+          />
+          <meta property="og:image:type" content="image/png" />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta
+            property="og:image:alt"
+            content="Muhammad Tanveer Abbas - Building innovative web products for SaaS startups"
           />
 
           {/* Twitter Card */}
@@ -72,6 +85,10 @@ function Page({
           <meta
             name="twitter:image"
             content="https://tanveer-v2-portfolio.netlify.app/static/misc/og.png"
+          />
+          <meta
+            name="twitter:image:alt"
+            content="Muhammad Tanveer Abbas - Building innovative web products for SaaS startups"
           />
 
 
