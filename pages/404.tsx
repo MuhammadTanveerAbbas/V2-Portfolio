@@ -7,7 +7,7 @@ function Page404() {
     <PortfolioPage title="404 — Page Not Found" description="This page doesn't exist.">
       <div className="portfolio-404">
         <span className="portfolio-404-code">404</span>
-        <p className="portfolio-404-headline">Page not found</p>
+        <h1 className="portfolio-404-headline">Page not found</h1>
         <p className="portfolio-404-sub">
           The page you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>

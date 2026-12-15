@@ -36,6 +36,11 @@ function Page({
           {/* Favicon */}
           <link
             rel="icon"
+            type="image/svg+xml"
+            href="/static/favicon/favicon.svg"
+          />
+          <link
+            rel="icon"
             type="image/png"
             sizes="32x32"
             href="/static/favicon/favicon-32x32.png"
@@ -47,6 +52,7 @@ function Page({
             href="/static/favicon/favicon-16x16.png"
           />
           <link rel="manifest" href="/static/favicon/site.webmanifest" />
+          <meta name="theme-color" content="#000a1f" />
 
           {/* Open Graph */}
           <meta property="og:type" content="website" />
@@ -54,17 +60,17 @@ function Page({
           <meta property="og:locale" content="en_US" />
           <meta
             property="og:url"
-            content="https://tanveer-v2-portfolio.netlify.app/"
+            content="https://tanveer-v2-portfolio.vercel.app/"
           />
           <meta property="og:title" content={formattedTitle} />
           <meta property="og:description" content={desc} />
           <meta
             property="og:image"
-            content="https://tanveer-v2-portfolio.netlify.app/static/misc/og.png"
+            content="https://tanveer-v2-portfolio.vercel.app/static/misc/og.png"
           />
           <meta
             property="og:image:secure_url"
-            content="https://tanveer-v2-portfolio.netlify.app/static/misc/og.png"
+            content="https://tanveer-v2-portfolio.vercel.app/static/misc/og.png"
           />
           <meta property="og:image:type" content="image/png" />
           <meta property="og:image:width" content="1200" />
@@ -73,18 +79,24 @@ function Page({
             property="og:image:alt"
             content="Muhammad Tanveer Abbas - Building innovative web products for SaaS startups"
           />
+          <meta
+            property="og:logo"
+            content="https://tanveer-v2-portfolio.vercel.app/static/logos/logo_no_text.png"
+          />
 
           {/* Twitter Card */}
           <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:site" content="@m_tanveerabbas" />
+          <meta name="twitter:creator" content="@m_tanveerabbas" />
           <meta
             name="twitter:url"
-            content="https://tanveer-v2-portfolio.netlify.app/"
+            content="https://tanveer-v2-portfolio.vercel.app/"
           />
           <meta name="twitter:title" content={formattedTitle} />
           <meta name="twitter:description" content={desc} />
           <meta
             name="twitter:image"
-            content="https://tanveer-v2-portfolio.netlify.app/static/misc/og.png"
+            content="https://tanveer-v2-portfolio.vercel.app/static/misc/og.png"
           />
           <meta
             name="twitter:image:alt"

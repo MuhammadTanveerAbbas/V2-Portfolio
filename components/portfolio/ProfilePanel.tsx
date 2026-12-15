@@ -29,7 +29,7 @@ function ProfilePanel() {
             height={500}
           />
           <div className="portfolio-identity-text">
-            <p className="portfolio-name">Muhammad Tanveer Abbas</p>
+            <h1 className="portfolio-name">Muhammad Tanveer Abbas</h1>
             <p className="portfolio-handle">
               <a href={X_URL} target="_blank" rel="noopener noreferrer">
                 @m_tanveerabbas

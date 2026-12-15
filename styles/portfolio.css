@@ -538,6 +538,7 @@
 }
 
 .portfolio-page .portfolio-name {
+  margin: 0;
   font-size: 18px;
   font-weight: 500;
   line-height: 21.6px;
@@ -673,6 +674,7 @@
 }
 
 .portfolio-page .portfolio-404-headline {
+  margin: 0;
   font-size: 26px;
   font-weight: 600;
   line-height: 31.2px;
