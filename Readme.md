@@ -2,78 +2,83 @@
 
 <img src="public/static/favicon/favicon.png" alt="Logo" width="80" />
 
-# V2 Portfolio Website 😎
+# Portfolio Website
 
 </div>
 
 <br/>
 
 <div align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="40" alt="Next.js" style="margin-right:12px;" />
   <img src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black&style=for-the-badge" height="40" alt="React" style="margin-right:12px;" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=black&style=for-the-badge" height="40" alt="Tailwind CSS" style="margin-right:12px;" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge" height="40" alt="TypeScript" style="margin-right:12px;" />
-  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge" height="40" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=black&style=for-the-badge" height="40" alt="Tailwind CSS" />
 </div>
 
-
 ---
 
-### 🧠 What is it
+## Overview
 
-**Developer Portfolio** is a modern, high performance portfolio built with **Next.js**, **Tailwind CSS**, **TypeScript**, **MDX**, and **Contentlayer**
-It highlights software craftsmanship, technical writing, and real world projects in a sleek and responsive layout
+A minimal, clean portfolio showcasing projects and professional work. Built with Next.js, TypeScript, and Tailwind CSS for a fast, responsive experience.
 
----
+## Features
 
-### 💡 Why it is
+- 🎨 **Clean Design** - Minimal interface with smooth animations
+- 📱 **Fully Responsive** - Works seamlessly on all devices
+- ⚡ **Fast Performance** - Optimized with Next.js SSG
+- 🌙 **Dark Theme** - Easy on the eyes
+- 📂 **Project Showcase** - Browse work samples and case studies
 
-Developers need a professional portfolio that demonstrates skills, projects, and content effectively
-**Developer Portfolio** provides a clean, fast, and interactive experience optimized for reading and navigation
+## Tech Stack
 
----
+- **Framework**: Next.js (Pages Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Animation**: Framer Motion
+- **Smooth Scroll**: Lenis
 
-### ⚙️ What is the Problem
+## Project Structure
 
-Many portfolios
+```
+├── components/       # React components
+│   ├── samwrks/     # Main portfolio components
+│   ├── projects/    # Project showcase components
+│   ├── contact/     # Contact form
+│   └── global/      # Navbar, Footer
+├── pages/           # Next.js pages
+├── data/            # Content and project data
+├── styles/          # Global styles
+└── public/          # Static assets
+```
 
-- Are static and lack interactivity
-- Do not handle rich content efficiently
-- Are difficult to maintain or extend
+## Getting Started
 
----
+```bash
+# Install dependencies
+pnpm install
 
-### 🧩 What is the Solution
+# Run development server
+pnpm dev
 
-**Developer Portfolio** delivers a modern, interactive, and maintainable portfolio using
+# Build for production
+pnpm build
+```
 
-- ⚡ **Next.js** for hybrid static and dynamic rendering
-- 🎨 **Tailwind CSS** for responsive styling
-- 📝 **MDX** and **Contentlayer** for blogs and projects
-- 🧠 **TypeScript** for type safety and reliability
-- 🔍 **SEO optimization** for discoverability
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
----
+## Pages
 
-### 🚀 Result
-
-A polished, responsive, and high performance portfolio that
-
-- Displays projects, blogs, and technical writing beautifully
-- Loads quickly across all devices
-- Supports rich content such as code snippets, LaTeX, and reading time
-- Is easy to maintain and expand
-
----
-
-### 🛠️ Technology Used
-
-Next.js • React • Tailwind CSS • TypeScript • MDX • Contentlayer • SWR • Google Fonts
+- `/` - Home with profile and work samples
+- `/projects` - Full project gallery
+- `/projects/tag/[tag]` - Filtered projects by tag
+- `/contact` - Contact form
 
 ---
 
 <div align="center">
 
-Designed and Developed with 🧠 by **Muhammad Tanveer Abbas** 🌟
+**Muhammad Tanveer Abbas**
+
+[GitHub](https://github.com/muhammadtanveerabbas) • [LinkedIn](https://www.linkedin.com/in/muhammadtanveerabbas) • [X](https://x.com/m_tanveerabbas)
 
 </div>
-

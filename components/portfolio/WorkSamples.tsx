@@ -1,0 +1,52 @@
+import React from "react";
+import projects from "../../data/content/projects";
+import { ExternalLinkIcon, GitHubIcon } from "./icons";
+
+function WorkSamples() {
+  return (
+    <div className="portfolio-work-samples" aria-label="Project screenshots">
+      {projects.map((project) => (
+        <figure className="portfolio-work-image" key={project.id}>
+          <img
+            src={project.img}
+            alt={`${project.title} project screenshot`}
+            loading="lazy"
+            decoding="async"
+          />
+          {(project.github || project.link) && (
+            <div className="portfolio-work-overlay">
+              {project.github && (
+                <a
+                  className="portfolio-work-action"
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${project.title} source code`}
+                  title="Source code"
+                >
+                  <GitHubIcon />
+                  <span className="portfolio-work-action-label">Source code</span>
+                </a>
+              )}
+              {project.link && (
+                <a
+                  className="portfolio-work-action"
+                  href={project.link}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={`${project.title} live preview`}
+                  title="Preview"
+                >
+                  <ExternalLinkIcon />
+                  <span className="portfolio-work-action-label">Preview</span>
+                </a>
+              )}
+            </div>
+          )}
+        </figure>
+      ))}
+    </div>
+  );
+}
+
+export default WorkSamples;

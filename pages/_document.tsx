@@ -22,6 +22,7 @@ class MyDocument extends Document {
             sizes="16x16"
             href="/static/favicon/favicon-16x16.png"
           />
+          <link rel="icon" href="/static/favicon/favicon.ico" sizes="any" />
           <link rel="manifest" href="/static/favicon/site.webmanifest" />
         </Head>
         <body>

@@ -13,11 +13,12 @@ const nextConfig = {
   },
 
   images: {
-    domains: ["yourdomain.com"],
-  },
-
-  eslint: {
-    ignoreDuringBuilds: false,
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "yourdomain.com",
+      },
+    ],
   },
 
   typescript: {

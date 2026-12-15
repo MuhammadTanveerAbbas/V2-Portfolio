@@ -1,8 +1,16 @@
-import "tailwindcss/tailwind.css";
+import "tailwindcss/index.css";
 import "../styles/main.css";
+import "../styles/portfolio.css";
+import "lenis/dist/lenis.css";
 
 import { AppProps } from "next/app";
+import SmoothScroll from "../components/portfolio/SmoothScroll";
 
 export default function App({ Component, pageProps }: AppProps) {
-  return <Component {...pageProps} />;
+  return (
+    <>
+      <SmoothScroll />
+      <Component {...pageProps} />
+    </>
+  );
 }

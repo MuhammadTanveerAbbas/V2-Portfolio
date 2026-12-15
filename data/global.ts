@@ -20,16 +20,6 @@ export const routes: Route[] = [
     path: "/",
     leavesWebsite: false
   },
-  {
-    title: "Projects",
-    path: "/projects",
-    leavesWebsite: false
-  },
-  {
-    title: "Contact",
-    path: "/contact",
-    leavesWebsite: false
-  }
 ];
 
 export const socialLinks = [

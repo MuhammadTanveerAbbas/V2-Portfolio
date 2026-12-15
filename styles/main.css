@@ -1,11 +1,13 @@
 @import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap");
 
+@config "../tailwind.config.js";
+
 /* Global Styles */
 body {
   width: 100%;
   min-height: 100vh;
   overflow-x: hidden;
-  @apply bg-bg;
+  background-color: #000a1f;
 }
 
 /* Hide Scrollbar */
@@ -28,7 +30,7 @@ body::-webkit-scrollbar {
   transform: translateY(-50%);
   height: 4px;
   width: 100vw;
-  @apply bg-fun-pink;
+  background-color: #00c7ff;
 }
 
 @media (max-width: 768px) {
@@ -38,7 +40,7 @@ body::-webkit-scrollbar {
     transform: translate(-50%, -50%);
     height: 8px;
     width: 150px;
-    @apply bg-fun-pink;
+    background-color: #00c7ff;
   }
 }
 
@@ -195,15 +197,22 @@ body::-webkit-scrollbar {
 }
 
 .heroTitle .sqD {
-  @apply scale-[0.8] lg:scale-100;
+  transform: scale(0.8);
+}
+
+@media (min-width: 1024px) {
+  .heroTitle .sqD {
+    transform: scale(1);
+  }
 }
 
 /* SVG Decorations */
 .sqD {
-  @apply absolute z-[-10];
+  position: absolute;
+  z-index: -10;
 }
 
-/* ── Contact Page ─────────────────────────────────────────────────────────── */
+/* Contact Page */
 .contact-card {
   background: rgba(0, 15, 46, 0.7);
   border: 1px solid rgba(0, 199, 255, 0.10);

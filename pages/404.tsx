@@ -1,31 +1,23 @@
-import React, { useEffect, useState } from "react";
-import Link from "next/link";
-import { randomNumberText } from "../utils/utils";
+import React from "react";
+import PortfolioPage from "../components/portfolio/PortfolioPage";
+import PillLink from "../components/portfolio/PillLink";
 
 function Page404() {
-  const [num404, setNum404] = useState("0000");
-
-  useEffect(() => {
-    randomNumberText("404", setNum404);
-  }, []);
-
   return (
-    <main
-      role="main"
-      className="min-h-screen w-full flex items-center justify-center flex-col animate-fadeIn px-4"
-    >
-      <h1 className="text-7xl text-white font-monospace font-bold">{`{ error: ${num404} }`}</h1>
-
-      <p className="text-fun-gray text-xl mt-8 text-center">
-        Sorry, looks like that page is missing.
-      </p>
-
-      <Link href="/" passHref>
-        <a className="mt-6 border border-fun-pink-light text-base px-6 py-2 rounded-xl text-fun-pink-light bg-fun-pink-darkerer hover:bg-fun-pink hover:text-white transition-colors cursor-pointer">
-          Return Home
-        </a>
-      </Link>
-    </main>
+    <PortfolioPage title="404 — Page Not Found" description="This page doesn't exist.">
+      <div className="portfolio-404">
+        <span className="portfolio-404-code">404</span>
+        <p className="portfolio-404-headline">Page not found</p>
+        <p className="portfolio-404-sub">
+          The page you&apos;re looking for doesn&apos;t exist or has been moved.
+        </p>
+        <div className="portfolio-404-action">
+          <PillLink href="/" variant="dark">
+            Back to Home
+          </PillLink>
+        </div>
+      </div>
+    </PortfolioPage>
   );
 }
 

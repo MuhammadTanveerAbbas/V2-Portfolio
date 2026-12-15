@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-const projectIconMap: Record<string, JSX.Element> = {
+const projectIconMap: Record<string, React.JSX.Element> = {
   bank: (
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" className="w-3 h-3">
       <path d="M3 21h18M3 10h18M5 6l7-3 7 3M4 10v11M20 10v11M8 10v11M12 10v11M16 10v11" />
@@ -39,6 +39,21 @@ const projectIconMap: Record<string, JSX.Element> = {
       <path d="M9 3c0 2 1 3 3 3s3-1 3-3" />
       <path d="M7.5 2.5l1 3" />
       <path d="M16.5 2.5l-1 3" />
+    </svg>
+  ),
+  gem: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" className="w-3 h-3">
+      <path d="M6 3h12l4 6-10 12L2 9l4-6z" />
+      <path d="M2 9h20" />
+      <path d="M8 3l4 6 4-6" />
+    </svg>
+  ),
+  drink: (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" className="w-3 h-3">
+      <path d="M4 3h16l-8 9-8-9z" />
+      <path d="M12 12v8" />
+      <path d="M8 21h8" />
+      <path d="M14 3l4-2" />
     </svg>
   ),
 };
