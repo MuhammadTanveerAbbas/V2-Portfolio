@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="public/static/favicon/favicon.png" alt="Logo" width="80" />
+<img src="public/static/favicon/M Logo.jpeg" alt="Logo" width="80" />
 
 # Portfolio Website
 
@@ -23,32 +23,33 @@ A minimal, clean portfolio showcasing projects and professional work. Built with
 
 ## Features
 
-- 🎨 **Clean Design** - Minimal interface with smooth animations
-- 📱 **Fully Responsive** - Works seamlessly on all devices
-- ⚡ **Fast Performance** - Optimized with Next.js SSG
-- 🌙 **Dark Theme** - Easy on the eyes
-- 📂 **Project Showcase** - Browse work samples and case studies
+- **Clean Design** - Minimal interface with smooth animations
+- **Fully Responsive** - Works seamlessly on all devices
+- **Fast Performance** - Optimized with Next.js SSG
+- **Dark Theme** - Easy on the eyes
+- **Project Showcase** - Browse work samples and case studies
 
 ## Tech Stack
 
-- **Framework**: Next.js (Pages Router)
+- **Framework**: Next.js 16 (Pages Router)
 - **Language**: TypeScript
-- **Styling**: Tailwind CSS
+- **Styling**: Tailwind CSS v4
 - **Animation**: Framer Motion
 - **Smooth Scroll**: Lenis
+- **Charts**: Recharts
 
 ## Project Structure
 
 ```
-├── components/       # React components
-│   ├── samwrks/     # Main portfolio components
-│   ├── projects/    # Project showcase components
-│   ├── contact/     # Contact form
-│   └── global/      # Navbar, Footer
-├── pages/           # Next.js pages
-├── data/            # Content and project data
-├── styles/          # Global styles
-└── public/          # Static assets
+├── components/
+│   ├── portfolio/    # Profile, tabs, work samples
+│   ├── projects/     # Project cards and gallery
+│   ├── contact/      # Contact section
+│   └── global/       # Navbar, Footer, Loading screen
+├── pages/            # Next.js pages
+├── data/             # Content and project data
+├── styles/           # Global styles
+└── public/           # Static assets
 ```
 
 ## Getting Started
@@ -66,12 +67,17 @@ pnpm build
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Pages
+## Projects
 
-- `/` - Home with profile and work samples
-- `/projects` - Full project gallery
-- `/projects/tag/[tag]` - Filtered projects by tag
-- `/contact` - Contact form
+| Project | Tags |
+|---|---|
+| [Aurielle Jewellery](https://aurielle-jewellery.vercel.app) | React, Redux, TailwindCSS, Vite |
+| [Zestymint](https://zestymint.vercel.app) | React, GSAP, TailwindCSS, Vite |
+| [Apex VPS](https://apex-vps.vercel.app) | React, TailwindCSS |
+| [Axel](https://axel-ai-landing-page.vercel.app) | React, TailwindCSS |
+| [Layers Editor](https://layers-editor-landing-page.vercel.app) | React, TailwindCSS |
+| [Nexcy](https://nexcy.vercel.app) | React, TailwindCSS |
+| [Opsync](https://opsync-io.vercel.app) | React, TailwindCSS |
 
 ---
 
