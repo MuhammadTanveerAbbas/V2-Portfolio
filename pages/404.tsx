@@ -4,7 +4,7 @@ import PillLink from "../components/portfolio/PillLink";
 
 function Page404() {
   return (
-    <PortfolioPage title="404 — Page Not Found" description="This page doesn't exist.">
+    <PortfolioPage title="404 - Page Not Found" description="This page doesn't exist.">
       <div className="portfolio-404">
         <span className="portfolio-404-code">404</span>
         <h1 className="portfolio-404-headline">Page not found</h1>
