@@ -1,4 +1,5 @@
 import React from "react";
+import SmartImage from "./SmartImage";
 import projects from "../../data/content/projects";
 import { ExternalLinkIcon, GitHubIcon } from "./icons";
 
@@ -7,9 +8,12 @@ function WorkSamples() {
     <div className="portfolio-work-samples" aria-label="Project screenshots">
       {projects.map((project) => (
         <figure className="portfolio-work-image" key={project.id}>
-          <img
+          <SmartImage
             src={project.img}
             alt={`${project.title} project screenshot`}
+            width={1920}
+            height={1080}
+            sizes="(min-width: 1200px) calc(100vw - 536px), calc(100vw - 40px)"
             loading="lazy"
             decoding="async"
           />

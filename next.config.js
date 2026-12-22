@@ -1,6 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  poweredByHeader: false,
 
   redirects: async () => {
     return [
@@ -13,16 +14,8 @@ const nextConfig = {
   },
 
   images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "yourdomain.com",
-      },
-    ],
-  },
-
-  typescript: {
-    ignoreBuildErrors: false,
+    formats: ["image/webp"],
+    minimumCacheTTL: 2678400, // 31 days
   },
 };
 

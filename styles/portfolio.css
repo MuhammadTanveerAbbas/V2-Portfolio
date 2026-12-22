@@ -14,8 +14,8 @@
   --portfolio-panel-radius: 70px;
   --portfolio-space: 28px;
   --portfolio-max: 1440px;
-  --portfolio-font: "Be Vietnam Pro", Inter, system-ui, sans-serif;
-  --portfolio-accent-font: "DM Mono", monospace;
+  --portfolio-font: var(--font-be-vietnam), Inter, system-ui, sans-serif;
+  --portfolio-accent-font: var(--font-dm-mono), "DM Mono", monospace;
 
   box-sizing: border-box;
   width: 100%;
@@ -246,6 +246,48 @@
   display: flex;
   flex-direction: column;
   width: 100%;
+}
+
+/* Skeleton loading: flat pulse under the image, never blocks it */
+.portfolio-page .smart-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  border-radius: var(--portfolio-card-radius);
+}
+
+.portfolio-page .smart-image-skeleton {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: rgb(238, 238, 238);
+  pointer-events: none;
+  animation: portfolio-skeleton-pulse 1.6s ease-in-out infinite;
+  transition: opacity 400ms ease;
+}
+
+.portfolio-page .smart-image-loaded .smart-image-skeleton {
+  opacity: 0;
+  animation: none;
+}
+
+.portfolio-page .smart-image img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@keyframes portfolio-skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.55;
+  }
 }
 
 .portfolio-page .portfolio-work-image img {

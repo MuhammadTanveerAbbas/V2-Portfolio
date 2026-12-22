@@ -1,4 +1,3 @@
-import { kebabCase } from "../../utils/utils";
 import { Project } from "../../types";
 
 const projects: Project[] = [
@@ -7,7 +6,7 @@ const projects: Project[] = [
     icon: "gem",
     title: "Aurielle Jewellery",
     desc: "An elegant marketing website for a premium jewellery brand, with interactive product galleries, brand storytelling and a mobile first design.",
-    img: "/static/projects/Aurielle-Jewellers-Shot.png",
+    img: "/static/projects/Aurielle-Jewellers-Shot.webp",
     link: "https://aurielle-jewellery.vercel.app",
     github: "https://github.com/MuhammadTanveerAbbas/aurielle-jewellery",
     tags: ["React", "Redux", "TailwindCSS", "Vite"],
@@ -17,7 +16,7 @@ const projects: Project[] = [
     icon: "drink",
     title: "Zestymint",
     desc: "A cinematic, scroll powered drink website with GSAP animations, parallax effects and video driven storytelling.",
-    img: "/static/projects/Zestymint-Shot.png",
+    img: "/static/projects/Zestymint-Shot.webp",
     link: "https://zestymint.vercel.app",
     github: "https://github.com/MuhammadTanveerAbbas/zestymint",
     tags: ["React", "GSAP", "TailwindCSS", "Vite", "JavaScript"],
@@ -26,7 +25,7 @@ const projects: Project[] = [
     id: 2,
     title: "Apex VPS",
     desc: "Landing page for Apex VPS.",
-    img: "/static/projects/Apex-VPS-Shots.png",
+    img: "/static/projects/Apex-VPS-Shots.webp",
     link: "https://apex-vps.vercel.app",
     github: "https://github.com/MuhammadTanveerAbbas/Apex-VPS",
     tags: ["React", "TailwindCSS"],
@@ -35,7 +34,7 @@ const projects: Project[] = [
     id: 3,
     title: "Axel",
     desc: "Landing page for Axel.",
-    img: "/static/projects/Axel-Shot.png",
+    img: "/static/projects/Axel-Shot.webp",
     link: "https://axel-ai-landing-page.vercel.app",
     github: "https://github.com/MuhammadTanveerAbbas/Axel-AI-Landing-Page",
     tags: ["React", "TailwindCSS"],
@@ -44,7 +43,7 @@ const projects: Project[] = [
     id: 4,
     title: "Layers Editor",
     desc: "Landing page for Layers Editor.",
-    img: "/static/projects/Layers-Editor-Shot.png",
+    img: "/static/projects/Layers-Editor-Shot.webp",
     link: "https://layers-editor-landing-page.vercel.app",
     github: "https://github.com/MuhammadTanveerAbbas/Layers-Editor-Landing-Page",
     tags: ["React", "TailwindCSS"],
@@ -53,7 +52,7 @@ const projects: Project[] = [
     id: 5,
     title: "Nexcy",
     desc: "Landing page for Nexcy.",
-    img: "/static/projects/Nexcy-Shot.png",
+    img: "/static/projects/Nexcy-Shot.webp",
     link: "https://nexcy.vercel.app",
     github: "https://github.com/MuhammadTanveerAbbas/Nexcy",
     tags: ["React", "TailwindCSS"],
@@ -62,19 +61,11 @@ const projects: Project[] = [
     id: 6,
     title: "Opsync",
     desc: "Landing page for Opsync.",
-    img: "/static/projects/Opsync-Shot.png",
+    img: "/static/projects/Opsync-Shot.webp",
     link: "https://opsync-io.vercel.app",
     github: "https://github.com/MuhammadTanveerAbbas/opsync",
     tags: ["React", "TailwindCSS"],
   },
 ];
-
-export const allTags = [];
-
-projects.forEach((project) => {
-  project.tags.forEach((tag) => !allTags.includes(tag) && allTags.push(tag));
-});
-
-export const allKebabTags = allTags.map((tag) => kebabCase(tag));
 
 export default projects;

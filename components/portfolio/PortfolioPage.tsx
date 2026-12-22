@@ -12,7 +12,7 @@ const SITE_URL = "https://tanveer-v2-portfolio.vercel.app";
 const SOCIAL_IMAGE = `${SITE_URL}/static/misc/og.png`;
 const SITE_NAME = "Muhammad Tanveer Abbas";
 const TWITTER_HANDLE = "@m_tanveerabbas";
-const THEME_COLOR = "#000a1f";
+const THEME_COLOR = "#ffffff";
 
 function PortfolioPage({
   title,
@@ -42,11 +42,6 @@ function PortfolioPage({
         <meta name="description" content={description} />
         <meta name="title" content={title} />
         <link rel="canonical" href={canonicalUrl} />
-        <link rel="icon" type="image/svg+xml" href="/static/favicon/favicon.svg" />
-        <link rel="icon" type="image/png" sizes="32x32" href="/static/favicon/favicon-32x32.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="/static/favicon/favicon-16x16.png" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/static/favicon/apple-touch-icon.png" />
-        <link rel="manifest" href="/static/favicon/site.webmanifest" />
         <meta name="theme-color" content={THEME_COLOR} />
         <meta property="og:type" content="website" />
         <meta property="og:site_name" content={SITE_NAME} />

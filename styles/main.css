@@ -1,17 +1,27 @@
-@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;700&family=DM+Mono:wght@400;500&display=swap");
+/*
+  Global base only.
+  All page chrome (profile panel, tabs, work samples, 404) lives in portfolio.css.
+  Fonts are self-hosted by next/font in pages/_app.tsx.
+*/
 
-@config "../tailwind.config.js";
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
 
-/* Global Styles */
 body {
   width: 100%;
   min-height: 100vh;
+  margin: 0;
   overflow-x: hidden;
-  background-color: #000a1f;
+  background-color: #ffffff;
+  color: #000000;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-/* Hide Scrollbar */
-html, body {
+/* Hide the page scrollbar, scrolling still works */
+html,
+body {
   scrollbar-width: none; /* Firefox */
   -ms-overflow-style: none; /* IE and Edge */
 }
@@ -19,268 +29,4 @@ html, body {
 html::-webkit-scrollbar,
 body::-webkit-scrollbar {
   display: none; /* Chrome, Safari, Opera */
-}
-
-/* Section Title Decoration */
-.landingSectionTitle::before {
-  content: "";
-  position: absolute;
-  top: 50%;
-  left: 105%;
-  transform: translateY(-50%);
-  height: 4px;
-  width: 100vw;
-  background-color: #00c7ff;
-}
-
-@media (max-width: 768px) {
-  .landingSectionTitle::before {
-    top: -20px;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    height: 8px;
-    width: 150px;
-    background-color: #00c7ff;
-  }
-}
-
-/* Mobile Navigation */
-.burger {
-  position: relative;
-}
-
-.burger svg {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%) scale(1) rotate(0deg);
-  opacity: 1;
-  transition: opacity 250ms ease, transform 250ms ease;
-}
-
-.burger svg[data-hide="true"] {
-  opacity: 0;
-  transform: translate(-50%, -50%) scale(0) rotate(90deg);
-}
-
-/* Burger button */
-.nav-burger-btn {
-  border: 1px solid rgba(255,255,255,0.10);
-  background: rgba(255,255,255,0.05);
-}
-.nav-burger-btn:hover {
-  background: rgba(0,199,255,0.10);
-  border-color: rgba(0,199,255,0.30);
-}
-
-/* Desktop nav link states */
-.nav-link {
-  border: 1px solid transparent;
-  cursor: pointer;
-}
-.nav-link-active {
-  background: rgba(0,199,255,0.08);
-  border-color: rgba(0,199,255,0.25);
-  color: #00c7ff;
-}
-.nav-link-inactive {
-  color: rgba(255,255,255,0.50);
-}
-.nav-link-inactive:hover {
-  color: #fff;
-  background: rgba(255,255,255,0.05);
-}
-.nav-icon-dim {
-  color: rgba(255,255,255,0.35);
-}
-.nav-link-inactive:hover .nav-icon-dim {
-  color: rgba(255,255,255,0.75);
-}
-
-/* GitHub button */
-.nav-github-btn {
-  border: 1px solid rgba(255,255,255,0.10);
-  color: rgba(255,255,255,0.55);
-}
-.nav-github-btn:hover {
-  color: #00c7ff;
-  border-color: rgba(0,199,255,0.35);
-  background: rgba(0,199,255,0.06);
-}
-
-/* Mobile fullscreen menu */
-.mobile-menu {
-  opacity: 0;
-  transform: translateY(-8px);
-  transition: opacity 300ms ease, transform 300ms ease;
-}
-
-.mobile-menu-open {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.mobile-menu-glow {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 280px;
-  height: 280px;
-  background: radial-gradient(circle, rgba(0,199,255,0.06) 0%, transparent 70%);
-  pointer-events: none;
-  border-radius: 50%;
-}
-
-.mobile-menu-item {
-  opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 300ms ease, transform 300ms ease;
-}
-
-.mobile-menu-item-open {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-/* Mobile nav item card */
-.mobile-nav-item {
-  border: 1px solid rgba(255,255,255,0.06);
-  background: rgba(255,255,255,0.03);
-}
-.mobile-nav-item:hover {
-  background: rgba(0,199,255,0.07);
-  border-color: rgba(0,199,255,0.22);
-}
-
-/* Mobile nav icon box */
-.mobile-nav-icon {
-  background: rgba(255,255,255,0.06);
-  color: rgba(255,255,255,0.45);
-}
-.mobile-nav-item:hover .mobile-nav-icon {
-  background: rgba(0,199,255,0.14);
-  color: #00c7ff;
-}
-
-/* Hero Element Animation */
-@keyframes scaleDownIn {
-  from {
-    opacity: 0;
-    transform: scale(4) translateY(0);
-  }
-
-  to {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
-}
-
-@keyframes float {
-
-  0%,
-  100% {
-    transform: translateY(0);
-  }
-
-  50% {
-    transform: translateY(5px);
-  }
-}
-
-.heroElem {
-  animation: scaleDownIn 1.5s cubic-bezier(0.87, 0, 0.13, 1);
-}
-
-.heroElem .sqD:not(.squiggle-hero-pop1) {
-  animation: float 2s infinite ease-in-out;
-}
-
-.heroTitle .sqD {
-  transform: scale(0.8);
-}
-
-@media (min-width: 1024px) {
-  .heroTitle .sqD {
-    transform: scale(1);
-  }
-}
-
-/* SVG Decorations */
-.sqD {
-  position: absolute;
-  z-index: -10;
-}
-
-/* Contact Page */
-.contact-card {
-  background: rgba(0, 15, 46, 0.7);
-  border: 1px solid rgba(0, 199, 255, 0.10);
-}
-
-.contact-input {
-  background: rgba(0, 10, 31, 0.8);
-  border: 1px solid rgba(0, 199, 255, 0.15);
-  outline: none;
-  color: #fff;
-}
-.contact-input::placeholder {
-  color: rgba(123, 137, 168, 0.5);
-}
-.contact-input:focus {
-  border-color: rgba(0, 199, 255, 0.15);
-  outline: none;
-  box-shadow: none;
-}
-
-.contact-submit-btn {
-  background: #00c7ff;
-  color: #000a1f;
-}
-.contact-submit-btn:hover:not(:disabled) {
-  background: #009ac5;
-  box-shadow: 0 8px 24px rgba(0, 199, 255, 0.25);
-  transform: translateY(-1px);
-}
-
-.contact-status-success {
-  background: rgba(34, 197, 94, 0.10);
-  border: 1px solid rgba(34, 197, 94, 0.25);
-  color: #4ade80;
-}
-.contact-status-error {
-  background: rgba(248, 113, 113, 0.10);
-  border: 1px solid rgba(248, 113, 113, 0.25);
-  color: #f87171;
-}
-
-.contact-info-icon {
-  background: rgba(0, 199, 255, 0.10);
-  color: #00c7ff;
-}
-
-.contact-social-btn {
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  background: rgba(255, 255, 255, 0.03);
-  flex: 1;
-}
-.contact-social-btn:hover {
-  background: rgba(0, 199, 255, 0.08);
-  border-color: rgba(0, 199, 255, 0.22);
-  transform: translateY(-2px);
-}
-
-.contact-social-icon {
-  background: rgba(255, 255, 255, 0.06);
-  color: rgba(255, 255, 255, 0.45);
-}
-.contact-social-btn:hover .contact-social-icon {
-  background: rgba(0, 199, 255, 0.14);
-  color: #00c7ff;
-}
-
-.contact-skill-tag {
-  background: rgba(0, 199, 255, 0.08);
-  border: 1px solid rgba(0, 199, 255, 0.18);
-  color: rgba(0, 199, 255, 0.85);
 }

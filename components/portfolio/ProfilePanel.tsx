@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import PillLink from "./PillLink";
 import {
   CalendarIcon,
@@ -21,12 +22,14 @@ function ProfilePanel() {
     <aside className="portfolio-profile" aria-label="Profile">
       <div className="portfolio-profile-inner">
         <div className="portfolio-identity">
-          <img
+          <Image
             className="portfolio-avatar"
             src="/static/images/Pfp.jpeg"
             alt="Muhammad Tanveer Abbas profile photo"
-            width={500}
-            height={500}
+            width={85}
+            height={85}
+            sizes="85px"
+            loading="eager"
           />
           <div className="portfolio-identity-text">
             <h1 className="portfolio-name">Muhammad Tanveer Abbas</h1>
