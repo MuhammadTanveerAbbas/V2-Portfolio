@@ -6,6 +6,11 @@ class MyDocument extends Document {
       <Html lang="en">
         <Head>
           <link
+            rel="icon"
+            type="image/svg+xml"
+            href="/static/favicon/favicon.svg"
+          />
+          <link
             rel="apple-touch-icon"
             sizes="180x180"
             href="/static/favicon/apple-touch-icon.png"

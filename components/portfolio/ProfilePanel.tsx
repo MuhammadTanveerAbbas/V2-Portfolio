@@ -24,7 +24,7 @@ function ProfilePanel() {
         <div className="portfolio-identity">
           <Image
             className="portfolio-avatar"
-            src="/static/images/Pfp.jpeg"
+            src="/static/images/profile.jpeg"
             alt="Muhammad Tanveer Abbas profile photo"
             width={85}
             height={85}

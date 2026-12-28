@@ -1,4 +1,1 @@
-allowBuilds:
-  deasync: true
-  esbuild: true
-  protobufjs: true
+# pnpm settings for this project (no workspace packages)

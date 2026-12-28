@@ -7,15 +7,15 @@ function PortfolioTabs() {
     <section className="portfolio-portfolio" aria-label="Portfolio">
       <nav className="portfolio-tabs" aria-label="Portfolio views">
         <div className="portfolio-tab-controls-single" role="group" aria-label="Portfolio view">
-          <button
-            type="button"
+          <a
+            href="#work-samples-panel"
             className="portfolio-tab portfolio-tab-active"
-            aria-pressed={true}
+            aria-current="true"
             aria-controls="work-samples-panel"
           >
             <WorkIcon />
             Work samples
-          </button>
+          </a>
         </div>
       </nav>
 

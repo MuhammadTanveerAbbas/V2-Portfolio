@@ -1,6 +1,10 @@
 {
   "name": "Muhammad Tanveer Abbas",
   "short_name": "Tanveer",
+  "description": "Web developer portfolio for B2B SaaS startups",
+  "lang": "en",
+  "start_url": "/",
+  "scope": "/",
   "icons": [
     {
       "src": "/static/favicon/android-chrome-192x192.png",

@@ -1,10 +1,17 @@
 {
+  "name": "v2-portfolio",
+  "version": "1.0.0",
   "private": true,
+  "description": "Web developer portfolio for B2B SaaS startups",
+  "author": "Muhammad Tanveer Abbas",
+  "license": "MIT",
+  "homepage": "https://tanveer-v2-portfolio.vercel.app",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "serve": "next start"
+    "serve": "next start",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "lenis": "^1.3.30",

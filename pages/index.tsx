@@ -3,8 +3,7 @@ import Head from "next/head";
 import PortfolioTabs from "../components/portfolio/PortfolioTabs";
 import ProfilePanel from "../components/portfolio/ProfilePanel";
 import PortfolioPage from "../components/portfolio/PortfolioPage";
-
-const SITE_URL = "https://tanveer-v2-portfolio.vercel.app";
+import { SITE_URL } from "../data/content/site";
 
 const personJsonLd = {
   "@context": "https://schema.org",

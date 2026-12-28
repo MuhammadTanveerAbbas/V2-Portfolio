@@ -16,17 +16,16 @@ body {
   overflow-x: hidden;
   background-color: #ffffff;
   color: #000000;
-  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 /* Hide the page scrollbar, scrolling still works */
-html,
-body {
+* {
   scrollbar-width: none; /* Firefox */
   -ms-overflow-style: none; /* IE and Edge */
 }
 
-html::-webkit-scrollbar,
-body::-webkit-scrollbar {
+*::-webkit-scrollbar {
   display: none; /* Chrome, Safari, Opera */
 }
+

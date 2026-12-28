@@ -1,0 +1,24 @@
+# Muhammad Tanveer Abbas
+
+> Web developer portfolio for B2B SaaS startups. I design and build fast, SEO-ready websites with Next.js, React and TypeScript.
+
+## Main
+
+- [Home](https://tanveer-v2-portfolio.vercel.app/): profile, services and work samples
+
+## Contact
+
+- [Book a call](https://cal.com/muhammadtanveerabbas)
+- [GitHub](https://github.com/muhammadtanveerabbas)
+- [LinkedIn](https://www.linkedin.com/in/muhammadtanveerabbas)
+- [X](https://x.com/m_tanveerabbas)
+
+## Work samples
+
+- [Aurielle Jewellery](https://aurielle-jewellery.vercel.app): premium jewellery brand website
+- [Zestymint](https://zestymint.vercel.app): scroll powered drink website
+- [Apex VPS](https://apex-vps.vercel.app): hosting landing page
+- [Axel](https://axel-ai-landing-page.vercel.app): AI product landing page
+- [Layers Editor](https://layers-editor-landing-page.vercel.app): editor landing page
+- [Nexcy](https://nexcy.vercel.app): product landing page
+- [Opsync](https://opsync-io.vercel.app): operations platform landing page

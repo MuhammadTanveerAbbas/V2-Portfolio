@@ -1,20 +1,17 @@
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 import Lenis from "lenis";
 
-type SmoothScrollProps = {
-  paused?: boolean;
-};
-
-function SmoothScroll({ paused = false }: SmoothScrollProps) {
-  const lenisRef = useRef<Lenis | null>(null);
-
+/**
+ * Smooth scrolling for the page with Lenis.
+ * It respects prefers-reduced-motion and cleans itself up on unmount.
+ */
+function SmoothScroll() {
   useEffect(() => {
     const lenis = new Lenis({
       autoRaf: false,
       anchors: true,
       respectReducedMotion: true,
     });
-    lenisRef.current = lenis;
 
     let frame = requestAnimationFrame(function raf(time) {
       lenis.raf(time);
@@ -24,27 +21,9 @@ function SmoothScroll({ paused = false }: SmoothScrollProps) {
     return () => {
       cancelAnimationFrame(frame);
       lenis.destroy();
-      lenisRef.current = null;
       document.body.style.overflow = "";
     };
   }, []);
-
-  useEffect(() => {
-    const lenis = lenisRef.current;
-    if (!lenis) return;
-
-    if (paused) {
-      lenis.stop();
-      document.body.style.overflow = "hidden";
-    } else {
-      lenis.start();
-      document.body.style.overflow = "";
-    }
-
-    return () => {
-      document.body.style.overflow = "";
-    };
-  }, [paused]);
 
   return null;
 }
